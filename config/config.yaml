@@ -1,0 +1,11 @@
+rssi_threshold: -70
+scan_interval: 2.0
+locations:
+  1: "Marketplace"
+  2: "Droid Depot"
+  3: "Resistance"
+  4: "Unknown"
+  5: "Alert"
+  6: "Dok Ondar's"
+  7: "First Order"
+output_topic: "/strongest_location_beacon"
